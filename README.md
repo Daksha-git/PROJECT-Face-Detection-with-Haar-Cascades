@@ -1,5 +1,7 @@
 # PROJECT-Face-Detection-with-Haar-Cascades
-# Face Detection using Haar Cascades with OpenCV and Matplotlib
+## Name : DAKSHA C
+## Reg No : 212224230048
+
 
 ## Aim
 
@@ -278,6 +280,43 @@ while cap.isOpened():
 cap.release()
 plt.close(fig)
 ```
+
+### OUTPUT:
+
+## Original Input Image
+
+<img width="552" height="288" alt="Screenshot 2026-12-06 182621" src="https://github.com/user-attachments/assets/79e765ef-88f4-4d09-a761-af3c20d0790d" />
+
+## Extracted ROI:
+<img width="507" height="280" alt="Screenshot 2026-12-06 182957" src="https://github.com/user-attachments/assets/ffb142a6-07ce-4594-b14f-7704e814a024" />
+ 
+
+## Canny Edge Detection :
+<img width="488" height="282" alt="Screenshot 2026-12-06 182631" src="https://github.com/user-attachments/assets/61ad22fb-a5b9-4588-bde8-7db1025a66d5" />
+
+## Contour Detection :
+<img width="492" height="270" alt="Screenshot 2026-12-06 182639" src="https://github.com/user-attachments/assets/9db393a0-d6e6-41b4-bd48-76954ae0a8c9" />
+
+## Face Detection Using Haar Cascade:
+<img width="587" height="335" alt="Screenshot 2026-12-06 182717" src="https://github.com/user-attachments/assets/9e1d325c-80a3-4e43-abd6-642e3323eb5e" />
+
+## Face and Eye Detection:
+<img width="581" height="330" alt="Screenshot 2026-12-06 182723" src="https://github.com/user-attachments/assets/b20924e3-6adf-4cbb-b388-1d7f7c4c11b2" />
+
+
+## Real-Time Face Detection Using Webcam: 
+<img width="867" height="655" alt="Screenshot 2026-12-06 182736" src="https://github.com/user-attachments/assets/cbda276d-cf3a-459c-962b-0684a7b8062c" />
+
+### RESULT :
+Thus, the Face Detection System was successfully implemented using Python and OpenCV with Haar Cascade classifiers.
+
+
+
+
+
+
+
+
 
 
 
